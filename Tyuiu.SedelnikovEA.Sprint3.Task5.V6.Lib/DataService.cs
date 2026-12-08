@@ -5,7 +5,7 @@ namespace Tyuiu.SedelnikovaEA.Sprint3.Task5.V6.Lib
 {
     public class DataService : ISprint3Task5V6
     {
-        public double GetSumSumSeries(int startValue1, int stopValue1, int startValue2, int stopValue2)
+        public double GetSumSumSeries(int startValue1, int startValue2, int stopValue1, int stopValue2)
         {
             double sum = 0;
 
