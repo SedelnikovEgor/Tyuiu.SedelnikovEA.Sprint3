@@ -13,10 +13,10 @@ namespace Tyuiu.SedelnikovaEA.Sprint3.Task5.V6.Lib
             {
                 for (int k = startValue2; k <= stopValue2; k++)
                 {
-                    sum += 1.0 / Math.Cos(k);
+                    sum += (1.0 / Math.Cos(k)) + 2.0;
                 }
             }
-            sum += 2.0;
+
             return Math.Round(sum, 3);
         }
     }
